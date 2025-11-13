@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TFG General Trading</title>
+<style>
+    body {
+        font-family: Calibri, sans-serif;
+        font-size: 16px;
+        background-color: #f8f9fa;
+        margin: 0;
+        padding: 0;
+    }
+
+    /* Header */
+    header {
+        background-color: #004d00;
+        color: white;
+        text-align: center;
+        padding: 20px;
+    }
+
+    /* Rotating text */
+    .marquee {
+        background-color: #e0e0e0;
+        color: gray;
+        font-weight: bold;
+        padding: 10px;
+        white-space: nowrap;
+        overflow: hidden;
+        box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    }
+
+    .marquee span {
+        display: inline-block;
+        padding-left: 100%;
+        animation: scroll-text 15s linear infinite;
+    }
+
+    @keyframes scroll-text {
+        0% { transform: translateX(0%); }
+        100% { transform: translateX(-100%); }
+    }
+
+    /* Navigation bar */
+    nav {
+        background-color: #333;
+        overflow: hidden;
+    }
+
+    nav ul {
+        list-style-type: none;
+        margin: 0;
+        padding: 0;
+    }
+
+    nav li {
+        float: left;
+        position: relative;
+    }
+
+    nav a {
+        display: block;
+        color: white;
+        text-align: center;
+        padding: 14px 20px;
+        text-decoration: none;
+        transition: background-color 0.3s;
+    }
+
+    nav a:hover {
+        background-color: green;
+    }
+
+    /* Dropdown menu */
+    nav li ul {
+        display: none;
+        position: absolute;
+        background-color: #333;
+        min-width: 180px;
+        z-index: 1;
+    }
+
+    nav li:hover ul {
+        display: block;
+    }
+
+    nav li ul li {
+        float: none;
+    }
+
+    section {
+        width: 80%;
+        margin: 40px auto;
+        background-color: white;
+        padding: 25px;
+        border-radius: 10px;
+        box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+
+    h2 {
+        color: #004d00;
+    }
+
+    /* Timeline */
+    .timeline {
+        margin-top: 20px;
+        padding-left: 20px;
+        border-left: 3px solid #004d00;
+    }
+
+    .timeline div {
+        margin: 15px 0;
+    }
+
+    .timeline span {
+        font-weight: bold;
+        color: #004d00;
+    }
+
+    /* Footer */
+    footer {
+        background-color: #004d00;
+        color: white;
+        text-align: center;
+        padding: 15px;
+        font-size: 14px;
+    }
+
+    footer:hover {
+        color: green;
+    }
+
+</style>
+</head>
+<body>
+
+<header>
+    <h1>TFG General Trading</h1>
+</header>
+
+<div class="marquee">
+    <span>Welcome to TFG General Trading — Delivering Quality, Integrity, and Growth</span>
+</div>
+
+<nav>
+    <ul>
+        <li><a href="#">Home ▼</a>
+            <ul>
+                <li><a href="#contact">Contact Us</a></li>
+                <li><a href="#vision">Vision</a></li>
+                <li><a href="#mission">Mission</a></li>
+                <li><a href="#values">Core Values</a></li>
+            </ul>
+        </li>
+        <li><a href="#who">Who We Are</a></li>
+        <li><a href="#growth">Growth Timeline</a></li>
+    </ul>
+</nav>
+
+<section id="who">
+    <h2>Who We Are</h2>
+    <p><strong>TFG General Trading</strong> is a leading trading company specializing in global imports, exports, and product distribution. We provide exceptional services across multiple sectors — ensuring quality, reliability, and customer satisfaction.</p>
+    <p>Founded with a vision to bridge international markets, TFG focuses on sustainable partnerships and transparent business practices.</p>
+</section>
+
+<section id="vision">
+    <h2>Our Vision</h2>
+    <p>To be a trusted global trading partner known for integrity, innovation, and excellence in every transaction.</p>
+</section>
+
+<section id="mission">
+    <h2>Our Mission</h2>
+    <p>To provide superior products and trading solutions that empower our clients and contribute to sustainable economic growth.</p>
+</section>
+
+<section id="values">
+    <h2>Our Core Values</h2>
+    <ul>
+        <li><strong>Integrity:</strong> Honesty and fairness in every deal.</li>
+        <li><strong>Commitment:</strong> Dedication to exceeding expectations.</li>
+        <li><strong>Innovation:</strong> Continuously improving processes and services.</li>
+        <li><strong>Customer Focus:</strong> Building relationships that last.</li>
+    </ul>
+</section>
+
+<section id="growth">
+    <h2>Growth Timeline</h2>
+    <div class="timeline">
+        <div><span>2020:</span> TFG General Trading was founded with a focus on local market supplies.</div>
+        <div><span>2021:</span> Expanded into international import/export operations.</div>
+        <div><span>2023:</span> Established strategic partnerships with global distributors.</div>
+        <div><span>2025:</span> Recognized as one of the fastest-growing trading companies in the region.</div>
+    </div>
+</section>
+
+<section id="contact">
+    <h2>Contact Us</h2>
+    <p><strong>Email:</strong> info@tfgtrading.com</p>
+    <p><strong>Phone:</strong> +971 123 456 789</p>
+    <p><strong>Address:</strong> Office 203, Business Tower, Dubai, UAE</p>
+</section>
+
+<footer>
+    © 2025 TFG General Trading. All Rights Reserved. | Copyright Protected
+</footer>
+
+</body>
+</html>
